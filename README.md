@@ -4,6 +4,7 @@
 
 教程：<https://datawhalechina.github.io/how-agentic/zh/>
 配套代码：[hello-agentic](https://github.com/giifft/hello-agentic)
+术语表：[GLOSSARY.md](./GLOSSARY.md)
 
 这些是写给自己看的记录，不是教程的复述。有理解错的地方，以原文为准。
 
